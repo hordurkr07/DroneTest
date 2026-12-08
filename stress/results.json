@@ -1,0 +1,64 @@
+{
+ "method": "voxel FEA, 1 mm hexahedra, solid PETG skin + 15% gyroid infill (8% stiffness)",
+ "elements": {
+  "arm": 66795,
+  "leg": 28282
+ },
+ "strength_MPa": {
+  "PETG_along_layers": 40,
+  "PETG_between_layers": 25
+ },
+ "load_cases": {
+  "hover": {
+   "load": "4.5 N thrust per motor",
+   "arm_peak_MPa": 0.7,
+   "arm_safety_factor": 56,
+   "leg_peak_MPa": 0.0,
+   "max_deflection_mm": 0.15
+  },
+  "full_throttle": {
+   "load": "15.5 N thrust per motor",
+   "arm_peak_MPa": 2.5,
+   "arm_safety_factor": 16,
+   "leg_peak_MPa": 0.0,
+   "max_deflection_mm": 0.52
+  },
+  "landing_0.5_m_s_grass": {
+   "load": "56 N up on each leg (about 12 g)",
+   "arm_peak_MPa": 2.6,
+   "arm_safety_factor": 16,
+   "leg_peak_MPa": 2.9,
+   "leg_safety_factor": 14,
+   "max_deflection_mm": 0.22
+  },
+  "side_hit_60N": {
+   "load": "60 N sideways on the front-left motor, while hovering",
+   "arm_peak_MPa": 10.7,
+   "arm_safety_factor": 3.7,
+   "leg_peak_MPa": 0.0,
+   "max_deflection_mm": 1.63,
+   "arm_breaks_at_N": 224
+  }
+ },
+ "arm_modes_Hz_PETG": {
+  "up_down_bending": 102.3,
+  "sideways_bending": 111.4,
+  "twist": 232.4
+ },
+ "hover_motor_frequency_Hz": 180,
+ "check_vs_beam_theory": {
+  "bending_Hz": {
+   "beam": 112.2,
+   "fea": 102.3
+  },
+  "tip_deflection_mm_per_N": {
+   "beam": 0.023,
+   "fea": 0.025
+  }
+ },
+ "stiffness": {
+  "leg_vertical_N_per_mm": 734,
+  "leg_sideways_N_per_mm": 19.1,
+  "arm_motor_vertical_mm_per_N": 0.025
+ }
+}
