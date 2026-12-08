@@ -1,0 +1,246 @@
+{
+ "drone": "propellers on, FPV add-on off, camera pod at 45 deg",
+ "units": "dBsm (10 log10 of m2)",
+ "radar_angles_deg_below": [
+  0,
+  5,
+  15,
+  30,
+  60
+ ],
+ "bands": {
+  "L 1.3 GHz": {
+   "0 deg": {
+    "average": -22.9,
+    "typical_median": -26.1,
+    "peak": -16.5
+   },
+   "5 deg": {
+    "average": -23.1,
+    "typical_median": -27.0,
+    "peak": -16.7
+   },
+   "15 deg": {
+    "average": -23.3,
+    "typical_median": -27.4,
+    "peak": -17.2
+   },
+   "30 deg": {
+    "average": -23.0,
+    "typical_median": -24.5,
+    "peak": -17.8
+   },
+   "60 deg": {
+    "average": -19.2,
+    "typical_median": -20.9,
+    "peak": -14.2
+   }
+  },
+  "S 3 GHz": {
+   "0 deg": {
+    "average": -19.5,
+    "typical_median": -22.9,
+    "peak": -11.6
+   },
+   "5 deg": {
+    "average": -19.8,
+    "typical_median": -23.2,
+    "peak": -10.9
+   },
+   "15 deg": {
+    "average": -20.3,
+    "typical_median": -21.4,
+    "peak": -13.6
+   },
+   "30 deg": {
+    "average": -21.6,
+    "typical_median": -23.2,
+    "peak": -14.7
+   },
+   "60 deg": {
+    "average": -17.5,
+    "typical_median": -18.5,
+    "peak": -12.8
+   }
+  },
+  "X 10 GHz": {
+   "0 deg": {
+    "average": -14.7,
+    "typical_median": -17.6,
+    "peak": -5.0
+   },
+   "5 deg": {
+    "average": -15.4,
+    "typical_median": -19.0,
+    "peak": -3.3
+   },
+   "15 deg": {
+    "average": -19.7,
+    "typical_median": -20.8,
+    "peak": -11.3
+   },
+   "30 deg": {
+    "average": -22.2,
+    "typical_median": -25.3,
+    "peak": -12.3
+   },
+   "60 deg": {
+    "average": -24.6,
+    "typical_median": -26.2,
+    "peak": -17.9
+   }
+  },
+  "Ku 16 GHz": {
+   "0 deg": {
+    "average": -13.2,
+    "typical_median": -15.7,
+    "peak": -3.7
+   },
+   "5 deg": {
+    "average": -14.6,
+    "typical_median": -18.1,
+    "peak": -3.6
+   },
+   "15 deg": {
+    "average": -17.4,
+    "typical_median": -20.7,
+    "peak": -5.7
+   },
+   "30 deg": {
+    "average": -17.5,
+    "typical_median": -24.6,
+    "peak": -2.3
+   },
+   "60 deg": {
+    "average": -14.8,
+    "typical_median": -20.8,
+    "peak": -1.8
+   }
+  },
+  "Ka 35 GHz": {
+   "0 deg": {
+    "average": -10.2,
+    "typical_median": -14.9,
+    "peak": 2.6
+   },
+   "5 deg": {
+    "average": -15.4,
+    "typical_median": -17.4,
+    "peak": -4.3
+   },
+   "15 deg": {
+    "average": -19.9,
+    "typical_median": -25.1,
+    "peak": -3.0
+   },
+   "30 deg": {
+    "average": -23.3,
+    "typical_median": -26.7,
+    "peak": -8.7
+   },
+   "60 deg": {
+    "average": -22.7,
+    "typical_median": -25.9,
+    "peak": -12.7
+   }
+  },
+  "W 77 GHz": {
+   "0 deg": {
+    "average": -4.8,
+    "typical_median": -10.4,
+    "peak": 13.6
+   },
+   "5 deg": {
+    "average": -15.7,
+    "typical_median": -19.4,
+    "peak": -2.3
+   },
+   "15 deg": {
+    "average": -16.9,
+    "typical_median": -23.1,
+    "peak": 1.2
+   },
+   "30 deg": {
+    "average": -23.5,
+    "typical_median": -28.3,
+    "peak": -6.8
+   },
+   "60 deg": {
+    "average": -22.8,
+    "typical_median": -27.5,
+    "peak": -6.0
+   }
+  }
+ },
+ "echo_share_percent_15deg": {
+  "L": {
+   "battery": 60,
+   "electronics": 18,
+   "motors": 12,
+   "wires": 5,
+   "pod": 4,
+   "frame": 1,
+   "props": 0
+  },
+  "S": {
+   "battery": 55,
+   "motors": 23,
+   "electronics": 8,
+   "wires": 7,
+   "pod": 4,
+   "frame": 3,
+   "props": 0
+  },
+  "X": {
+   "frame": 26,
+   "motors": 25,
+   "electronics": 18,
+   "battery": 16,
+   "wires": 11,
+   "pod": 3,
+   "props": 0
+  },
+  "Ku": {
+   "frame": 44,
+   "motors": 18,
+   "electronics": 16,
+   "wires": 10,
+   "battery": 9,
+   "pod": 4,
+   "props": 0
+  },
+  "Ka": {
+   "battery": 37,
+   "frame": 29,
+   "wires": 18,
+   "electronics": 10,
+   "motors": 3,
+   "pod": 2,
+   "props": 0
+  },
+  "W": {
+   "wires": 37,
+   "battery": 36,
+   "frame": 19,
+   "electronics": 4,
+   "motors": 3,
+   "pod": 1,
+   "props": 0
+  }
+ },
+ "validation": {
+  "plate_10cm_normal_10GHz_m2": {
+   "code": 1.3982,
+   "exact": 1.3982
+  },
+  "plate_10deg_m2": {
+   "code": 0.0234,
+   "exact": 0.02334
+  },
+  "sphere_r0.1_m2": {
+   "code": 0.0328,
+   "exact": 0.0314
+  },
+  "hidden_plate_m2": 0.0
+ }
+}
